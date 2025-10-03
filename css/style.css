@@ -304,17 +304,21 @@ body {
 .menu-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr); /* 3 menu per baris */
-  gap: 2rem; /* jarak horizontal & vertikal */
+  gap: 2rem; /* jarak antar menu horizontal & vertikal */
   justify-items: center;
+}
+
+.menu-card {
+  text-align: center;
 }
 
 .menu-card img {
   width: 200px;
   height: 200px;
   object-fit: cover;
-  border-radius: 50%; /* bulat */
+  border-radius: 50%; /* bentuk bulat */
   margin-bottom: 1rem;
-  border: 2px solid var(--primary);
+  border: 2px solid var(--primary); /* garis pinggir opsional */
 }
 
 .menu-card-title {
@@ -322,20 +326,6 @@ body {
   font-weight: 600;
   color: #fff;
 }
-
-/* Responsif */
-@media (max-width: 1024px) {
-  .menu-row {
-    grid-template-columns: repeat(2, 1fr); /* 2 per baris */
-  }
-}
-
-@media (max-width: 600px) {
-  .menu-row {
-    grid-template-columns: 1fr; /* 1 per baris */
-  }
-}
-
 
 /* Responsif: layar tablet/HP */
 @media (max-width: 1024px) {
